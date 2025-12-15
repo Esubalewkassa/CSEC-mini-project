@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile - Esubalew Kassa  </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Esubalew Kassa </h1>
+        <p class="tagline">Web Developer</p>
+    </header>
+    
+    <div class="container">
+        <div class="profile-section">
+            <h2>About Me</h2>
+            <div class="image-container">
+                <img src="yo.jpg" 
+                     alt="Profile picture of Esubalew Kassa  " class="profile-img">
+            </div>
+            
+            <p class="bio">
+                Hello! I'm Esubalew Kassa  , a passionate web developer with a focus on creating responsive, user-friendly websites. 
+                I'm currently studying first year at ADAMA SCIENCE AND TECHNOLOGY University, where I'm deepening my knowledge in FULL STACK DEVELOPER.
+            </p>
+            <p class="bio">
+                In my free time, I enjoy CODING, contributing to open-source projects.
+                I believe in continuous learning and enjoy staying up-to-date with the latest web development trends and technologies.
+            </p>
+            <p class="bio">
+                My goal is to create digital experiences that are not only visually appealing but also accessible to everyone, 
+                regardless of their abilities or devices.
+            </p>
+            
+            <div class="social-icons">
+                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" title="Portfolio"><i class="fas fa-briefcase"></i></a>
+            </div>
+        </div>
+        
+        <div class="form-section">
+            <h2>Get In Touch</h2>
+            <p>Have a question or want to work together? Feel free to reach out!</p>
+            
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    <div class="error" id="nameError">Please enter your name</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Your Email *</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <div class="error" id="emailError">Please enter a valid email address</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+                    <div class="error" id="messageError">Please enter a message</div>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+                
+                <div class="success-message" id="successMessage">
+                    <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully.
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2023 Esubalew Kassa  . All Rights Reserved.</p>
+        <p>This personal profile page was created as an HTML/CSS/JS mini project.</p>
+    </footer>
+    
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>
